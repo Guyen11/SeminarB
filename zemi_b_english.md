@@ -2,7 +2,7 @@
 
 ## 1. Research Objective
 
-This notebook (`semi_b_1_2_2.ipynb`) evaluates how effectively a compact Vision-Language Model (`Qwen/Qwen3-VL-2B-Instruct`) using structured and spatially grounded captioning preserves visual structure and object layout in a **round-trip image reconstruction pipeline** ($\text{Image} \rightarrow \text{Text} \rightarrow \text{Image}$), compared against a traditional short-caption baseline (`Salesforce/blip-image-captioning-base`).
+This notebook (`semi_b_1.ipynb`) evaluates how effectively a compact Vision-Language Model (`Qwen/Qwen3-VL-2B-Instruct`) using structured and spatially grounded captioning preserves visual structure and object layout in a **round-trip image reconstruction pipeline** ($\text{Image} \rightarrow \text{Text} \rightarrow \text{Image}$), compared against a traditional short-caption baseline (`Salesforce/blip-image-captioning-base`).
 
 By holding the text-to-image (T2I) generator fixed and varying only the captioning strategy, this study tests three questions:
 
