@@ -2,7 +2,7 @@
 
 ## 1. 研究目的
 
-本ノートブック（`semi_b_1.ipynb`）では、**往復画像再構成パイプライン**（$\text{Image} \rightarrow \text{Text} \rightarrow \text{Image}$）において、小型の視覚言語モデル（`Qwen/Qwen3-VL-2B-Instruct`）による構造化・空間グラウンディング付きキャプションが、従来の短いキャプション（`Salesforce/blip-image-captioning-base`）よりも画像の視覚構造や物体配置をどの程度正確に保持できるかを評価します。
+本ノートブック（`semi_b_1.ipynb`）では、**往復画像再構成パイプライン** Image -> Text -> Image において、小型の視覚言語モデル（`Qwen/Qwen3-VL-2B-Instruct`）による構造化・空間グラウンディング付きキャプションが、従来の短いキャプション（`Salesforce/blip-image-captioning-base`）よりも画像の視覚構造や物体配置をどの程度正確に保持できるかを評価します。
 
 テキストからの画像生成モデル（T2I）を固定し、キャプション生成戦略のみを変更することで、以下の3点を検証しています。
 
